@@ -405,14 +405,39 @@ footer{margin-top:34px;padding:26px 0 30px;border-top:1px solid var(--line);back
           <button class="add" onclick="add('h9')">أضف للسلة +</button>
         </div>
       </article>
-    </div>
-    <div class="rows">
-      <div class="row"><div><div class="row-name">بطاطس مقلية</div><div class="row-desc">مقرمشة</div></div>
-        <div class="row-right"><div class="price">30 <small>ج.م</small></div><button class="mini-add" onclick="add('h10')">+</button></div></div>
-      <div class="row"><div><div class="row-name">مخلل</div><div class="row-desc">مخلل بلدي</div></div>
-        <div class="row-right"><div class="price">10 <small>ج.م</small></div><button class="mini-add" onclick="add('h11')">+</button></div></div>
-      <div class="row"><div><div class="row-name">كولا</div><div class="row-desc">مثلجة</div></div>
-        <div class="row-right"><div class="price">15 <small>ج.م</small></div><button class="mini-add" onclick="add('h12')">+</button></div></div>
+      <article class="card reveal">
+        <div class="card-img">
+          <img data-img="h10" alt="بطاطس مقلية" loading="lazy">
+          
+        </div>
+        <div class="card-body">
+          <div class="card-top"><div class="card-name">بطاطس مقلية</div><div class="price">30 <small>ج.م</small></div></div>
+          <p class="card-desc">مقرمشة</p>
+          <button class="add" onclick="add('h10')">أضف للسلة +</button>
+        </div>
+      </article>
+      <article class="card reveal">
+        <div class="card-img">
+          <img data-img="h11" alt="مخلل" loading="lazy">
+          
+        </div>
+        <div class="card-body">
+          <div class="card-top"><div class="card-name">مخلل</div><div class="price">10 <small>ج.م</small></div></div>
+          <p class="card-desc">مخلل بلدي</p>
+          <button class="add" onclick="add('h11')">أضف للسلة +</button>
+        </div>
+      </article>
+      <article class="card reveal">
+        <div class="card-img">
+          <img data-img="h12" alt="كولا" loading="lazy">
+          
+        </div>
+        <div class="card-body">
+          <div class="card-top"><div class="card-name">كولا</div><div class="price">15 <small>ج.م</small></div></div>
+          <p class="card-desc">مثلجة</p>
+          <button class="add" onclick="add('h12')">أضف للسلة +</button>
+        </div>
+      </article>
     </div>
   </section>
 
@@ -468,7 +493,7 @@ footer{margin-top:34px;padding:26px 0 30px;border-top:1px solid var(--line);back
 
 <script>
 const WA="201112614440";
-const ITEMS={"h1": {"n": "حواوشي لحمة بلدي", "p": 55, "i": "h1"}, "h2": {"n": "حواوشي دبل لحمة", "p": 85, "i": "h2"}, "h3": {"n": "حواوشي فراخ", "p": 60, "i": "h3"}, "h4": {"n": "حواوشي سجق", "p": 65, "i": "h4"}, "h5": {"n": "حواوشي جبنة", "p": 70, "i": "h5"}, "h6": {"n": "حواوشي ميكس", "p": 75, "i": "h6"}, "h7": {"n": "حواوشي مشكل عائلي", "p": 200, "i": "h7"}, "h8": {"n": "كبدة إسكندراني", "p": 75, "i": "h8"}, "h9": {"n": "طرب", "p": 70, "i": "h9"}, "h10": {"n": "بطاطس مقلية", "p": 30, "i": ""}, "h11": {"n": "مخلل", "p": 10, "i": ""}, "h12": {"n": "كولا", "p": 15, "i": ""}};
+const ITEMS={"h1": {"n": "حواوشي لحمة بلدي", "p": 55, "i": "h1"}, "h2": {"n": "حواوشي دبل لحمة", "p": 85, "i": "h2"}, "h3": {"n": "حواوشي فراخ", "p": 60, "i": "h3"}, "h4": {"n": "حواوشي سجق", "p": 65, "i": "h4"}, "h5": {"n": "حواوشي جبنة", "p": 70, "i": "h5"}, "h6": {"n": "حواوشي ميكس", "p": 75, "i": "h6"}, "h7": {"n": "حواوشي مشكل عائلي", "p": 200, "i": "h7"}, "h8": {"n": "كبدة إسكندراني", "p": 75, "i": "h8"}, "h9": {"n": "طرب", "p": 70, "i": "h9"}, "h10": {"n": "بطاطس مقلية", "p": 30, "i": "h10"}, "h11": {"n": "مخلل", "p": 10, "i": "h11"}, "h12": {"n": "كولا", "p": 15, "i": "h12"}};
 const cart={};
 const fmt=n=>n.toLocaleString('en-US')+" ج.م";
 
@@ -547,7 +572,6 @@ render();
 <script src="imgdata1.js"></script>
 <script src="imgdata2.js"></script>
 <script src="imgdata3.js"></script>
-<script src="imgdata4.js"></script>
 <script>document.querySelectorAll("[data-img]").forEach(function(e){var k=e.getAttribute("data-img");if(window.IMGDATA&&IMGDATA[k])e.src=IMGDATA[k];});document.querySelectorAll("[data-hero]").forEach(function(e){var k=e.getAttribute("data-hero");if(window.IMGDATA&&IMGDATA[k])e.style.backgroundImage="url("+IMGDATA[k]+")";});</script>
 </body>
 </html>
